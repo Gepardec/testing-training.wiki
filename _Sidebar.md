@@ -1,5 +1,5 @@
 # Overview
-### [Introduction in to TDD](github.com/Gepardec/TDD-Training/wiki/TDD-Einfuehrung)
+### [Introduction in to TDD](github.com/Gepardec/TDD-Training/tree/master/TDD-Einfuehrung)
 
 
 # Types of Tests
